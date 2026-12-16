@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import NetworkCore from '../components/NetworkCore'
 import Terminal from '../components/Terminal'
 import HackerBackground from '../components/HackerBackground'
@@ -8,73 +9,28 @@ function Home() {
 
   return (
     <main className="portfolio">
-
       <HackerBackground />
 
-      {/* =========================
-          HEADER
-      ========================= */}
-
+      {/* NAVBAR */}
       <nav className="navbar">
-
-        {/* =========================
-            TOP LEFT MENU
-        ========================= */}
-
         <div className="navbar-menu">
-
-          <a href="/about">
-            about
-          </a>
-
-          <a href="/skills">
-            skills
-          </a>
-
-          <a href="/projects">
-            projects
-          </a>
-
-          <a href="/experience">
-            experience
-          </a>
-
-          <a href="/certifications">
-            certifications
-          </a>
-
-          <a href="/resume">
-            resume
-          </a>
-
+          <Link to="/about">about</Link>
+          <Link to="/skills">skills</Link>
+          <Link to="/projects">projects</Link>
+          <Link to="/experience">experience</Link>
+          <Link to="/certifications">certifications</Link>
+          <Link to="/resume">resume</Link>
         </div>
-
-
-        {/* =========================
-            LOGO
-        ========================= */}
 
         <div className="logo">
-
           <span>&lt;</span>
-
           AK
-
           <span>/&gt;</span>
-
         </div>
 
-
-        {/* =========================
-            TOP RIGHT ACTIONS
-        ========================= */}
-
         <div className="navbar-actions">
-
-          {/* LINKEDIN */}
-
           <a
-            href="https://www.linkedin.com/"
+            href="https://www.linkedin.com/in/anjan-kumar-s-a65581247"
             target="_blank"
             rel="noopener noreferrer"
             className="nav-social"
@@ -83,157 +39,66 @@ function Home() {
             in
           </a>
 
-
-          {/* CONTACT */}
-
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="nav-social"
             aria-label="Contact"
           >
             👤
-          </a>
-
+          </Link>
         </div>
-
       </nav>
 
-
-      {/* =========================
-          HERO
-      ========================= */}
-
+      {/* HERO */}
       <section className="hero">
-
         <div className="hero-content">
-
-          {/* =========================
-              SYSTEM STATUS
-          ========================= */}
-
           <div className="status">
-
             <span className="status-dot"></span>
-
             SYSTEM ONLINE
-
           </div>
 
-
-          {/* =========================
-              INITIALIZING MESSAGE
-          ========================= */}
-
           <p className="terminal-line">
-
             &gt; initializing_secure_connection...
-
           </p>
-
-
-          {/* =========================
-              NAME
-          ========================= */}
 
           <h1>
-
             ANJAN
-
-            <span>
-              KUMAR S
-            </span>
-
+            <span>KUMAR S</span>
           </h1>
 
-
-          {/* =========================
-              ROLE
-          ========================= */}
-
           <h2>
-
-            JR{' '}
-
-            <strong>
-              SECURITYENGINEER
-            </strong>
-
+            Cyber{' '}
+            <strong>SECURITY ENGINEER</strong>
           </h2>
 
-
-          {/* =========================
-              DESCRIPTION
-          ========================= */}
-
           <p className="description">
-
-            Network Security • Linux • Firewalls • Cloud Security
-
+            Network Security • Linux • Firewalls • Cybersecurity Auditing
           </p>
 
-
-          {/* =========================
-              AUTHENTICATED TERMINAL
-          ========================= */}
-
           {authenticated && (
-
             <div className="terminal-wrapper">
-
-              {/* ACCESS GRANTED */}
-
               <div className="terminal-access-granted">
-
                 <div className="access-message">
-
-                  <span>
-                    [✓]
-                  </span>
-
+                  <span>[✓]</span>
                   ACCESS GRANTED
-
                 </div>
-
 
                 <div className="access-subtitle">
-
                   SECURE TERMINAL INITIALIZED
-
                 </div>
-
               </div>
-
-
-              {/* TERMINAL */}
 
               <Terminal />
 
-
-              {/* TERMINAL HINT */}
-
               <div className="terminal-hint">
-
-                <span>
-                  [!]
-                </span>
-
+                <span>[!]</span>
                 TYPE <strong>"help"</strong> TO VIEW AVAILABLE COMMANDS
-
               </div>
-
             </div>
-
           )}
 
-
-          {/* =========================
-              ENTER SYSTEM BUTTON
-          ========================= */}
-
           {!authenticated && (
-
             <div className="hero-buttons">
-
               <button
                 className="primary-btn"
                 onClick={() => setAuthenticated(true)}
@@ -241,33 +106,20 @@ function Home() {
                 ENTER SYSTEM
               </button>
 
-
-              <a
-                href="/contact"
+              <Link
+                to="/contact"
                 className="secondary-btn"
               >
                 CONTACT ME
-              </a>
-
+              </Link>
             </div>
-
           )}
-
         </div>
-
-
-        {/* =========================
-            3D NETWORK
-        ========================= */}
 
         <div className="hero-visual">
-
           <NetworkCore />
-
         </div>
-
       </section>
-
     </main>
   )
 }
