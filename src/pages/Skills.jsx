@@ -24,7 +24,6 @@ const SKILLS = [
       'Incident escalation support',
     ],
   },
-
   {
     id: 'siem',
     code: 'SIEM',
@@ -49,7 +48,6 @@ const SKILLS = [
       'Suspicious event identification',
     ],
   },
-
   {
     id: 'network',
     code: 'NET',
@@ -77,7 +75,6 @@ const SKILLS = [
       'Connectivity investigation',
     ],
   },
-
   {
     id: 'firewall',
     code: 'FW',
@@ -104,7 +101,6 @@ const SKILLS = [
       'Traffic filtering and monitoring',
     ],
   },
-
   {
     id: 'ids',
     code: 'IDS',
@@ -129,7 +125,6 @@ const SKILLS = [
       'Suspicious traffic investigation',
     ],
   },
-
   {
     id: 'vapt',
     code: 'VAPT',
@@ -154,9 +149,6 @@ const SKILLS = [
       'Remediation recommendations',
     ],
   },
-  
-
-  
   {
     id: 'linux',
     code: 'LNX',
@@ -183,7 +175,6 @@ const SKILLS = [
       'System troubleshooting',
     ],
   },
-
   {
     id: 'cti',
     code: 'CTI',
@@ -206,6 +197,39 @@ const SKILLS = [
       'Threat intelligence integration',
     ],
   },
-]
+];
+
+function Skills() {
+  return (
+    <main className="skills-page">
+      <div className="skills-container">
+        {SKILLS.map((skill) => (
+          <article className="skill-card" key={skill.id}>
+            <div className="skill-card-header">
+              <span className="skill-code">{skill.code}</span>
+              <span className="skill-level">{skill.level}</span>
+            </div>
+
+            <h2>{skill.title}</h2>
+
+            <p>{skill.description}</p>
+
+            <div className="skill-technologies">
+              {skill.technologies.map((tech) => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
+
+            <ul className="skill-details">
+              {skill.details.map((detail) => (
+                <li key={detail}>{detail}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </main>
+  );
+}
 
 export default Skills;
