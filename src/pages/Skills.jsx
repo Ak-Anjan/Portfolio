@@ -156,33 +156,7 @@ const SKILLS = [
   },
   
 
-{
-  id: 'audit',
-  code: 'AUD',
-  title: 'SECURITY AUDITING',
-  level: 'CORE',
-  description:
-    'Performing cybersecurity audits, reviewing security policies, assessing firewall configurations and identifying security gaps across IT infrastructure.',
-  technologies: [
-    'Security Auditing',
-    'Firewall Auditing',
-    'Security Policies',
-    'Configuration Review',
-    'Risk Assessment',
-    'Security Controls',
-    'Audit Reporting',
-  ],
-  details: [
-    'Firewall security audits',
-    'Security policy assessment',
-    'Infrastructure configuration reviews',
-    'Identification of security gaps',
-    'Security audit report preparation',
-    'Risk analysis and remediation recommendations',
-  ],
-},
-
-
+  
   {
     id: 'linux',
     code: 'LNX',
@@ -233,3 +207,5 @@ const SKILLS = [
     ],
   },
 ]
+
+export default Skills;
