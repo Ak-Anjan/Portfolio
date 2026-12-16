@@ -32,12 +32,8 @@ const SKILLS = [
     description:
       'Analysing security events and system logs using centralized monitoring platforms to identify potential threats.',
     technologies: [
-      'Wazuh',
-      'ELK Stack',
-      'Syslog',
-      'Log Correlation',
-      'Event Monitoring',
-      'Firewall Logs',
+      'Wazuh', 'ELK Stack', 'Syslog', 'Log Correlation',
+      'Event Monitoring', 'Firewall Logs',
     ],
     details: [
       'Centralized log monitoring',
@@ -56,15 +52,8 @@ const SKILLS = [
     description:
       'Securing and troubleshooting network infrastructure through traffic analysis, network monitoring and access controls.',
     technologies: [
-      'TCP/IP',
-      'DNS',
-      'VLAN',
-      'VPN',
-      'NAT',
-      'ACL',
-      'Wireshark',
-      'tcpdump',
-      'Nmap',
+      'TCP/IP', 'DNS', 'VLAN', 'VPN', 'NAT', 'ACL',
+      'Wireshark', 'tcpdump', 'Nmap',
     ],
     details: [
       'Network traffic analysis',
@@ -83,14 +72,8 @@ const SKILLS = [
     description:
       'Managing firewall configurations, security policies, traffic filtering and perimeter security across network environments.',
     technologies: [
-      'pfSense',
-      'OPNsense',
-      'Sophos Firewall',
-      'Palo Alto',
-      'FortiGate',
-      'Firewall Rules',
-      'NAT',
-      'VPN',
+      'pfSense', 'OPNsense', 'Sophos Firewall',
+      'Palo Alto', 'FortiGate', 'Firewall Rules', 'NAT', 'VPN',
     ],
     details: [
       'Firewall rule management',
@@ -109,12 +92,8 @@ const SKILLS = [
     description:
       'Monitoring network activity and identifying suspicious traffic using intrusion detection and prevention technologies.',
     technologies: [
-      'Suricata',
-      'Snort',
-      'Custom Rules',
-      'IDS/IPS',
-      'Network Alerts',
-      'Threat Detection',
+      'Suricata', 'Snort', 'Custom Rules',
+      'IDS/IPS', 'Network Alerts', 'Threat Detection',
     ],
     details: [
       'Intrusion detection monitoring',
@@ -133,12 +112,8 @@ const SKILLS = [
     description:
       'Identifying security weaknesses in web applications, servers and network devices through vulnerability assessment and security testing.',
     technologies: [
-      'Greenbone/OpenVAS',
-      'Nessus',
-      'Nmap',
-      'Burp Suite',
-      'OWASP',
-      'CVSS',
+      'Greenbone/OpenVAS', 'Nessus', 'Nmap',
+      'Burp Suite', 'OWASP', 'CVSS',
     ],
     details: [
       'Vulnerability scanning',
@@ -157,14 +132,8 @@ const SKILLS = [
     description:
       'Working with Linux environments, system administration, security services and troubleshooting.',
     technologies: [
-      'Ubuntu',
-      'Kali Linux',
-      'Windows',
-      'Bash',
-      'Python',
-      'SSH',
-      'rsyslog',
-      'systemd',
+      'Ubuntu', 'Kali Linux', 'Windows', 'Bash',
+      'Python', 'SSH', 'rsyslog', 'systemd',
     ],
     details: [
       'Linux system administration',
@@ -183,11 +152,8 @@ const SKILLS = [
     description:
       'Exploring threat intelligence data and indicators of compromise to understand emerging cyber threats.',
     technologies: [
-      'ThreatFox',
-      'IOC Analysis',
-      'Threat Feeds',
-      'Malware Intelligence',
-      'C2 Indicators',
+      'ThreatFox', 'IOC Analysis', 'Threat Feeds',
+      'Malware Intelligence', 'C2 Indicators',
     ],
     details: [
       'Indicator of compromise analysis',
@@ -202,25 +168,25 @@ const SKILLS = [
 function Skills() {
   return (
     <main className="skills-page">
-      <div className="skills-container">
+      <div className="skills-grid">
         {SKILLS.map((skill) => (
           <article className="skill-card" key={skill.id}>
-            <div className="skill-card-header">
-              <span className="skill-code">{skill.code}</span>
-              <span className="skill-level">{skill.level}</span>
-            </div>
+            <div className="skill-icon">{skill.code}</div>
 
-            <h2>{skill.title}</h2>
+            <div className="skill-card-header">
+              <h2>{skill.title}</h2>
+              <span>{skill.level}</span>
+            </div>
 
             <p>{skill.description}</p>
 
-            <div className="skill-technologies">
+            <div className="skill-items">
               {skill.technologies.map((tech) => (
                 <span key={tech}>{tech}</span>
               ))}
             </div>
 
-            <ul className="skill-details">
+            <ul>
               {skill.details.map((detail) => (
                 <li key={detail}>{detail}</li>
               ))}
