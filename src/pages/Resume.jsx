@@ -29,14 +29,11 @@ function Resume() {
           <h3>[ PROFESSIONAL SUMMARY ]</h3>
 
           <p>
-            Junior Security Engineer with hands-on experience in network
-            security, IDS/IPS, SIEM, firewall administration, vulnerability
-            assessment, and security monitoring. Skilled in Suricata, Snort,
-            Wazuh, ELK Stack, pfSense, OPNsense, Wireshark, Nmap, Linux,
-            Python, and Bash. Experienced in security testing, threat
-            detection, incident investigation, network traffic analysis,
-            and security hardening, with a strong focus on securing network
-            infrastructure and supporting day-to-day security operations.
+            Cyber Security Engineer with hands-on experience in security monitoring, SIEM alert analysis, log investigation, 
+            network traffic analysis, and vulnerability assessment. 
+            Experienced with Wazuh, ELK Stack, Suricata, Snort, Wireshark, and firewall platforms. 
+            Skilled in identifying suspicious activities, investigating security events, documenting findings, and supporting incident response. 
+            M.Sc. Cyber Security graduate and CompTIA Security+ certified.
           </p>
         </section>
 
@@ -44,37 +41,39 @@ function Resume() {
           <h3>[ TECHNICAL SKILLS ]</h3>
 
           <div className="resume-skill-group">
-            <strong>SECURITY</strong>
+            <strong>SOC Operations</strong>
             <p>
-              SIEM • Security Monitoring • Alert Triage • Log Analysis •
-              Incident Investigation • Incident Response • Threat Detection •
-              VAPT • Vulnerability Assessment • Security Hardening • Threat
-              Hunting • IOC/TTP Analysis • OWASP Top 10 • CVE/CVSS
+             Security Monitoring • Alert Triage • Incident Investigation • Log Correlation • Suspicious Activity Analysis • IOC Awareness
+              • Incident Documentation • Phishing Analysis • Authentication Log Analysis • Incident Severity Classification
+               • MITRE ATT&CK Fundamentals • Windows Event Log Analysis • Incident Escalation • Remediation Tracking
             </p>
           </div>
 
           <div className="resume-skill-group">
-            <strong>TOOLS</strong>
+            <strong>SIEM & Detection</strong>
             <p>
-              Wazuh • ELK Stack • Suricata • Snort • Filebeat • Wireshark •
-              Nmap • Burp Suite • OWASP ZAP • SQLMap • DVWA • pfSense •
-              OPNsense • Git • GitHub
+              Wazuh • ELK Stack • Suricata • Snort • Custom Detection Rules • Security Event Review
             </p>
           </div>
 
           <div className="resume-skill-group">
-            <strong>NETWORKING & SYSTEMS</strong>
+            <strong>NETWORK & ENDPOINT ANALYSIS</strong>
             <p>
-              TCP/IP • DNS • HTTP/HTTPS • VPN • Firewalls • VLAN • Routing •
-              OSPF • ACL • DHCP • NAT • Cisco IOS • Linux • Ubuntu • Windows •
-              Network Troubleshooting
+              Tcpdump • Nmap • TCP/IP • DNS • HTTP/HTTPS • VLAN • ACL • NAT • VPN • Routing
             </p>
           </div>
-
-          <div className="resume-skill-group">
-            <strong>CLOUD & SCRIPTING</strong>
+<div className="resume-skill-group">
+            <strong>PLATFORMS & SCRIPTING</strong>
             <p>
-              AWS EC2 • AWS IAM • Python • Bash • NIST CSF • CIS Controls
+             pfSense • OPNsense • Linux • Ubuntu • Kali Linux • Windows • Python • Bash
+            </p>
+          </div>
+          <div className="resume-skill-group">
+            <strong>SECURITY AUDITING & VULNERABILITY ASSESSMENT</strong>
+            <p>
+              Cybersecurity Auditing • Security Policy Review • Firewall Auditing • Configuration Auditing • Security Controls Assessment
+               • Risk Assessment • Audit Report Preparation
+               • Remediation Recommendations • Greenbone/OpenVAS • Nessus • Burp Suite • VAPT
             </p>
           </div>
         </section>

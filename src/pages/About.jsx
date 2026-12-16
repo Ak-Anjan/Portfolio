@@ -36,10 +36,10 @@ function About() {
             </p>
 
             <p className="about-main-text">
-              Jr Security Engineer focused on protecting
-              infrastructure, networks and systems through
-              practical security operations and resilient
-              technology solutions.
+              Cyber Security Engineer focused on security operations, network defense, 
+              vulnerability assessment, and incident investigation. Experienced in SIEM monitoring, firewall management, 
+              threat detection, and security analysis using tools like Wazuh, Suricata, Wireshark, and pfSense. 
+              Passionate about identifying security risks, strengthening infrastructure, and building reliable security solutions.
             </p>
 
             <p>
